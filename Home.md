@@ -1,1 +1,1 @@
-Welcome to the Noname wiki!
+![画像](https://github.com/asakura-laboratory/common/blob/hirabayashi-outline/2017/thesis/image/VR.jpg)
